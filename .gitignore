@@ -1,0 +1,14 @@
+cmake-build-*/
+build/
+.idea/
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+*.o
+*.obj
+*.log
+
+EOSConfig.h

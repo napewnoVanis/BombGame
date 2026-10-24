@@ -1,0 +1,26 @@
+# Blender 5.1.2 MTL File: 'Sketchfab_2025_07_06_15_13_12.blend'
+# www.blender.org
+
+newmtl Metal
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd FrameBaseColor_4096px.png
+map_Ns FrameRoughness_4096px.png
+map_refl FrameMetallic_4096px.png
+map_Bump -bm 1.000000 FrameNormal_4096px.png
+
+newmtl Wood
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd SeatBaseColor_4096px.png
+map_Ns SeatRoughness_4096px.png
+map_refl SeatMetallic_4096px.png
+map_Bump -bm 1.000000 SeatNormal_4096px.png

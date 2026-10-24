@@ -1,0 +1,15 @@
+This project uses third-party 3D assets listed below.
+
+1. Bleacher
+Author / Publisher: Hellz
+Source: https://www.fab.com/listings/6250b777-5152-4661-9c86-f0950ad68273
+License: Fab Free / Standard License
+License URL: https://www.fab.com/eula
+Changes: Converted/imported for use in BombGame; may have been resized, repositioned, or converted to project formats.
+
+2. Portable Light Tower
+Author / Publisher: RedHyacinth
+Source: https://www.fab.com/listings/6ddf2394-b47c-41a2-8b04-462fbd4c66be
+License: Fab Free / Standard License
+License URL: https://www.fab.com/eula
+Changes: Converted/imported for use in BombGame; may have been resized, repositioned, or converted to project formats.
