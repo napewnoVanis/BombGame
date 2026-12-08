@@ -2,7 +2,7 @@
 
 **C++20 · OpenGL 3.3 · GLSL · CMake · Epic Online Services**
 
-A first-person 3D arena game built around a custom OpenGL rendering pipeline, destructible voxel-like environments, throwable bomb physics, AI behavior, and two-player online matches. The project emphasizes **graphics programming, real-time simulation, and multiplayer state synchronization** rather than relying on a game engine. Was a university project
+A first-person 3D arena game built around a custom OpenGL rendering pipeline, destructible voxel-like environments, throwable bomb physics, AI behavior, and two-player online matches. The project emphasizes **graphics programming, real-time simulation, and multiplayer state synchronization** rather than relying on a game engine. Was an university project
 
 ## Technical highlights
 
